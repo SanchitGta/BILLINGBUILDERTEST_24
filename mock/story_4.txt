@@ -1,0 +1,2 @@
+story 4 built by run 8 (mock)
+  ref=4 base=exec/5 pwd=/workspace/code isrepo=yes
