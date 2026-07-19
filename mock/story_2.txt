@@ -1,0 +1,2 @@
+story 2 built by run 6 (mock)
+  ref=2 base=exec/5 pwd=/workspace/code isrepo=yes
